@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "name": "World Domination Plan",
+  "tagline": "A tongue-in-cheek project about one very big idea",
+  "description": "World Domination Plan is a playful one-page project site that shares an ambitious idea with a wink. It is online and open to anyone curious.",
+  "kind": "Organization",
+  "lang": "en",
+  "theme": {
+    "accent": "#7a2e2e",
+    "mode": "dark",
+    "type": "editorial"
+  },
+  "hero": {
+    "eyebrow": "A project in progress",
+    "headline": "A world domination plan, written down at last",
+    "sub": "Every big scheme starts as an idea. This is where this one lives while it takes shape.",
+    "cta": {
+      "label": "",
+      "href": ""
+    }
+  },
+  "sections": [
+    {
+      "type": "text",
+      "title": "The idea",
+      "body": "It started as one line: world domination plan.\n\nThe details are still being worked out. For now, this page holds the idea and leaves room for it to grow."
+    },
+    {
+      "type": "text",
+      "title": "What comes next",
+      "body": "More will be added here as the plan develops.\n\nCheck back to see where it goes."
+    },
+    {
+      "type": "faq",
+      "title": "Questions",
+      "items": [
+        {
+          "q": "Is this serious?",
+          "a": "It is an idea in its early stages. The details have not been shared yet."
+        },
+        {
+          "q": "How can I follow along?",
+          "a": "Come back to this page. Updates will appear here as the plan takes shape."
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "email": "",
+    "phone": "",
+    "address": "",
+    "city": "",
+    "region": "",
+    "postal": "",
+    "country": "",
+    "instagram": ""
+  },
+  "keywords": [
+    "world domination plan",
+    "world domination idea",
+    "big idea project",
+    "ambitious plan"
+  ],
+  "site_url": "https://sites.frijolito.app/world-domination-plan-mgh9/",
+  "made_by": "Megan"
+}
